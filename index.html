@@ -55,6 +55,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 8
 .btn-primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
 .btn-ghost{background:color-mix(in srgb,var(--card) 70%,transparent)}
 .btn-ghost:hover{border-color:var(--moss);color:var(--moss)}
+.worlds{margin-bottom:1.4rem}.worlds .card{padding:1.2rem 1.3rem}.worlds .patch{width:48px;height:48px;font-size:1.1rem;margin-bottom:.7rem}
 .hub-banner{display:flex;align-items:center;gap:1.1rem;margin-bottom:1.4rem;padding:1.1rem 1.3rem;border-radius:var(--radius);
   border:1px solid color-mix(in srgb,var(--accent) 45%,var(--line-2));
   background:linear-gradient(120deg,color-mix(in srgb,var(--accent) 14%,var(--card)),var(--card));transition:.25s;color:var(--text)}
@@ -336,10 +337,15 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
         <div class="hb-txt">
           <div class="hb-k">CAK3D_Creations · the build hub</div>
           <h3>See all my apps, firmware &amp; interactive projects →</h3>
-          <p>Flying Flocks, trail nav, 3D worlds, music players and more — try them in your browser or grab the APK.</p>
+          <p>Flying Flocks, ESP32 firmware, ZeeT Chat, trail nav, threat maps, 3D worlds, music players and more — try them in your browser, grab the APK or flash a board.</p>
         </div>
         <span class="hb-go">Open hub <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
       </a>
+      <div class="grid g3 worlds">
+        <a class="card" href="https://real-cak3d.github.io/platform-of-things/" target="_blank" rel="noopener" style="--c:#8fbf6a"><div class="patch"><i class="fa-solid fa-person-hiking"></i></div><h3>Platform of Things</h3><p>Walk through my story, skills and builds in a little 3D world.</p></a>
+        <a class="card" href="https://cak3d-truck.vercel.app" target="_blank" rel="noopener" style="--c:#e98b6a"><div class="patch"><i class="fa-solid fa-truck-pickup"></i></div><h3>Tiny Truck</h3><p>Drive a tiny truck around a 3D world of my projects.</p></a>
+        <a class="card" href="https://cak3d-pc.vercel.app" target="_blank" rel="noopener" style="--c:#6fb3c9"><div class="patch"><i class="fa-solid fa-desktop"></i></div><h3>3D PC</h3><p>Sit down at my desk and click around my computer.</p></a>
+      </div>
       <a class="pulse" href="observatory.html" id="pulse" hidden>
         <span class="pk"><i class="fa-solid fa-fire"></i> Most active right now</span>
         <span class="pl" id="pulse-list"></span>
@@ -400,6 +406,25 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
         <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-cube"></i>Unreal Engine</span>
         <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-image"></i>GIMP</span>
         <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-bolt"></i>IFTTT</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-code"></i>TypeScript</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-python"></i>Python</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-android"></i>Kotlin / Android</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-microchip"></i>C / C++ (ESP32 &amp; Arduino)</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-html5"></i>HTML &amp; CSS</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-terminal"></i>Shell &amp; PowerShell</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-react"></i>React</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-bolt-lightning"></i>Vite</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-cubes"></i>Three.js</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-n"></i>Next.js</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-globe"></i>Cesium &amp; Leaflet</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-mobile-screen"></i>Capacitor</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-window-maximize"></i>Electron</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-database"></i>Supabase</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-caret-up"></i>Vercel</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-github"></i>GitHub Pages</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-network-wired"></i>Tailscale</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-brands fa-raspberry-pi"></i>Raspberry Pi</span>
+        <span class="item done"><span class="box">✓</span><i class="ico fa-solid fa-robot"></i>Claude Code</span>
       </div>
     </div>
   </section>
@@ -487,7 +512,7 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
           <div class="wp"><span class="pin"><i class="fa-solid fa-campground"></i></span><div class="yrs">10+ years</div><h4>Event Promotion 🎉</h4><p>Promoted and curated several music festivals.</p></div>
           <div class="wp"><span class="pin"><i class="fa-solid fa-wrench"></i></span><div class="yrs">8 years</div><h4>Mechanic 🔧</h4><p>Fixing cars for a living, from diagnostics to full rebuilds.</p></div>
           <div class="wp"><span class="pin"><i class="fa-solid fa-gamepad"></i></span><div class="yrs">5 years</div><h4>Development 🎮</h4><p>Dabbled in Unity, Unreal Engine, and DayZ editor and server builds.</p></div>
-          <div class="wp"><span class="pin"><i class="fa-solid fa-code"></i></span><div class="yrs">3 years</div><h4>Programming 💻</h4><p>JavaScript, Node.js, NPM, Discord.js. Comfortable with Visual Studio Code, Git, GitHub, GitHub Actions, MongoDB, Heroku.</p></div>
+          <div class="wp"><span class="pin"><i class="fa-solid fa-code"></i></span><div class="yrs">3 years</div><h4>Programming 💻</h4><p>JavaScript, TypeScript, Python, Kotlin, C/C++, Node.js, NPM, Discord.js, React. Comfortable with Visual Studio Code, Git, GitHub, GitHub Actions, Supabase, Vercel, MongoDB, Heroku.</p></div>
           <div class="wp" style="padding-bottom:0"><span class="pin"><i class="fa-solid fa-compass-drafting"></i></span><div class="yrs">3 years</div><h4>CAD 📐</h4><p>Creating precise designs for mechanical and creative projects.</p></div>
         </div>
       </div>
@@ -501,8 +526,6 @@ footer{margin-top:40px;color:var(--muted);font-size:.9rem}
         <a class="btn btn-primary" href="https://discord.gg/mahQZmTZxJ"><i class="fa-brands fa-discord"></i> Discord</a>
       </div>
       <div class="gear" style="margin-top:1.4rem">
-        <span class="item next"><span class="box"></span><i class="ico fa-brands fa-python"></i>Python</span>
-        <span class="item next"><span class="box"></span><i class="ico fa-brands fa-raspberry-pi"></i>Raspberry Pi</span>
         <span class="item next"><span class="box"></span><i class="ico fa-solid fa-database"></i>SQLite</span>
         <span class="item next"><span class="box"></span><i class="ico fa-brands fa-aws"></i>AWS</span>
         <span class="item next"><span class="box"></span><i class="ico fa-solid fa-shapes"></i>Blender</span>
